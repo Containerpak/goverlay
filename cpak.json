@@ -4,7 +4,7 @@
   "name": "Goverlay",
   "description": "Configure MangoHud, vkBasalt and related gaming overlays.",
   "version": "1.9.2",
-  "image": "ghcr.io/containerpak/goverlay@sha256:32397111053ad702f3211e64a43b45fd31bd9a1571242f3a60bc68196ebf3f02",
+  "image": "ghcr.io/containerpak/goverlay@sha256:fd0cc080e9f71290bceafeb60dfc7506e054400e4848b47cec94781da620fee7",
   "binaries": [
     "/usr/bin/goverlay"
   ],
